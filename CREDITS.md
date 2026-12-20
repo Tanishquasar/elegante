@@ -1,7 +1,8 @@
 # Credits
 
-The depth layout's spacing and the ideas for the layouts and the fan's exit come
-from [skwd-wall](https://github.com/liixini/skwd-wall), under this license:
+Élégante is heavily based on [skwd-wall](https://github.com/liixini/skwd-wall):
+its layouts, the fan's exit and the depth layout's spacing come from there. It is
+used under this license:
 
 MIT License
 

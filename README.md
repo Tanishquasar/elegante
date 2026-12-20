@@ -6,7 +6,8 @@
 
 <p align="center">
   A wallpaper picker for macOS, one keyboard shortcut away.<br>
-  Six layouts, popular color schemes, and your terminal takes the same colors.
+  Six layouts, popular color schemes, and your terminal takes the same colors.<br>
+  <b>Heavily based on <a href="https://github.com/liixini/skwd-wall">skwd-wall</a>, rebuilt for the Mac.</b>
 </p>
 
 <p align="center">
@@ -18,10 +19,27 @@
 <p align="center">
   <a href="../../releases/latest"><b>Download for Mac</b></a> ·
   <a href="#controls">Controls</a> ·
-  <a href="#build-from-source">Build</a>
+  <a href="#build-from-source">Build</a> ·
+  <a href="#skwd-wall-on-mac">skwd-wall on Mac</a>
 </p>
 
 <p><img src="docs/images/hero.jpg" width="100%" alt="The fan layout: wallpapers spread as wedges around a numbered hub, with a row of glass controls across the top."></p>
+
+<!-- Showcase video goes here. -->
+
+## skwd-wall on Mac
+
+Élégante (also typed Elegante) is heavily based on
+[skwd-wall](https://github.com/liixini/skwd-wall), liixini's wallpaper selector
+for Linux. If you searched for skwd-wall for Mac, this is a macOS take on its
+pickers: the fan, the other layouts and much of the feel come from there. It's
+written from scratch in Swift and Metal. It's an independent project, not an
+official port, so please report its bugs [here](../../issues) and not to
+skwd-wall.
+
+skwd-wall does far more. Élégante handles still pictures and has no video or
+Wallpaper Engine wallpapers, online sources, playlists, schedules, search or
+per-display choices.
 
 ## Install
 
@@ -236,8 +254,17 @@ the picker on launch, `ELEGANTE_FRAMESTATS=1` logs slow frames, and
 Bug reports and pull requests are welcome. Say which macOS version and Mac you're
 on.
 
+## Acknowledgements
+
+- [liixini](https://github.com/liixini), for
+  [skwd-wall](https://github.com/liixini/skwd-wall), which this project is built
+  around. Go star it.
+- [Kian Blakey](https://github.com/kianblakley/pibble), for Pibble, which
+  skwd-wall's depth view is based on.
+- [lutgen](https://github.com/ozwaldorf/lutgen-rs), for the recoloring method and
+  most palettes.
+- The authors of the color schemes, listed in [CREDITS.md](CREDITS.md).
+
 ## License
 
-[MIT](LICENSE). [CREDITS.md](CREDITS.md) lists what this borrows. The screenshots
-use original artwork, Hokusai's *Great Wave* (public domain) and NASA imagery
-(NASA, ESA, CSA, STScI; NASA's Goddard Space Flight Center).
+[MIT](LICENSE). [CREDITS.md](CREDITS.md) includes skwd-wall's license notice.
