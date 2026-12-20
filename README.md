@@ -5,9 +5,8 @@
 <h1 align="center">Élégante</h1>
 
 <p align="center">
-  A wallpaper picker for macOS, one keyboard shortcut away.<br>
+  A wallpaper picker for macOS, heavily based on <a href="https://github.com/liixini/skwd-wall">skwd-wall</a>.<br>
   Six layouts, popular color schemes, and your terminal takes the same colors.<br>
-  <b>Heavily based on <a href="https://github.com/liixini/skwd-wall">skwd-wall</a>, rebuilt for the Mac.</b>
 </p>
 
 <p align="center">
@@ -20,26 +19,21 @@
   <a href="../../releases/latest"><b>Download for Mac</b></a> ·
   <a href="#controls">Controls</a> ·
   <a href="#build-from-source">Build</a> ·
-  <a href="#skwd-wall-on-mac">skwd-wall on Mac</a>
+  <a href="#roadmap">Roadmap</a>
 </p>
 
 <p><img src="docs/images/hero.jpg" width="100%" alt="The fan layout: wallpapers spread as wedges around a numbered hub, with a row of glass controls across the top."></p>
 
 <!-- Showcase video goes here. -->
 
-## skwd-wall on Mac
+## Based on skwd-wall
 
 Élégante (also typed Elegante) is heavily based on
 [skwd-wall](https://github.com/liixini/skwd-wall), liixini's wallpaper selector
-for Linux. If you searched for skwd-wall for Mac, this is a macOS take on its
-pickers: the fan, the other layouts and much of the feel come from there. It's
-written from scratch in Swift and Metal. It's an independent project, not an
-official port, so please report its bugs [here](../../issues) and not to
-skwd-wall.
-
-skwd-wall does far more. Élégante handles still pictures and has no video or
-Wallpaper Engine wallpapers, online sources, playlists, schedules, search or
-per-display choices.
+for Linux. The fan, the other layouts and much of the feel come from there. For
+anyone looking for something like skwd-wall on a Mac, this is a separate app,
+written from scratch in Swift and Metal. It is not a port or an official
+version, so please report its bugs [here](../../issues).
 
 ## Install
 
@@ -51,8 +45,8 @@ The build isn't notarized by Apple, so macOS blocks it the first time. Open
 
 **macOS 14+ · Apple silicon and Intel · free and open source.**
 
-I've tested it on macOS 27 on Apple silicon. Treat macOS 14 to 26 and Intel Macs
-as experimental, and please [report](../../issues) what you find.
+Tested on macOS 27 on Apple silicon. Support for macOS 14 to 26 and Intel Macs is
+experimental, and [reports](../../issues) from those setups are welcome.
 
 ## Six layouts
 
@@ -200,36 +194,6 @@ take it back.
 
 </details>
 
-## Good to know
-
-With **Icon & widget style** set to a Tinted option, Élégante can also tint your
-icons to match the wallpaper. It uses a private macOS API that a future update
-could break.
-
-On macOS 26 and later the controls are Liquid Glass; on earlier versions they're
-a frosted blur. With Reduce Motion on, things fade instead of flying.
-
-### Saved files
-
-Recolored copies go in `~/Library/Application Support/Elegante`. Élégante doesn't
-delete them on its own, because another Space may still be showing one. Settings
-can delete the ones that aren't on a display. Thumbnails are cached in
-`~/Library/Caches/elegante`.
-
-### Limitations
-
-- macOS lets an app set the wallpaper of the current Space on each display.
-  Other Spaces keep what they had.
-- macOS doesn't say when another app already uses a shortcut. If something else
-  happens when you press it, pick another in Settings.
-
-### Uninstall
-
-Turn off **Open at login** and set terminal colors to **None**, quit, and delete
-the app. To remove its data, delete `~/Library/Application Support/Elegante`
-(change any desktop that uses a copy from there first),
-`~/Library/Caches/elegante`, and run `defaults delete app.elegante.picker`.
-
 ## Build from source
 
 Needs the macOS 26 SDK or later (Xcode 26 or its Command Line Tools), even
@@ -249,6 +213,18 @@ the picker on launch, `ELEGANTE_FRAMESTATS=1` logs slow frames, and
 `ELEGANTE_FOLDER`, `ELEGANTE_SUPPORT_DIR`, `ELEGANTE_KITTY_DIR` and
 `ELEGANTE_TERMINAL_HOME` point it at other folders.
 
+## Roadmap
+
+Élégante currently handles still pictures. Planned for future releases:
+
+- Live (video) wallpapers
+- More layouts
+- Wallpaper Engine scenes
+- Online wallpaper sources
+- Playlists and schedules
+- Search
+- A different wallpaper on each display
+
 ## Contributing
 
 Bug reports and pull requests are welcome. Say which macOS version and Mac you're
@@ -258,7 +234,7 @@ on.
 
 - [liixini](https://github.com/liixini), for
   [skwd-wall](https://github.com/liixini/skwd-wall), which this project is built
-  around. Go star it.
+  around.
 - [Kian Blakey](https://github.com/kianblakley/pibble), for Pibble, which
   skwd-wall's depth view is based on.
 - [lutgen](https://github.com/ozwaldorf/lutgen-rs), for the recoloring method and
