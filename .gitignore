@@ -1,0 +1,12 @@
+.build/
+.swiftpm/
+dist/
+Elegante.app/
+*.dmg
+.DS_Store
+
+# Working notes and reference material, kept off the public repository.
+HANDOFF.md
+PRODUCT.md
+plan.md
+showcase.mp4
