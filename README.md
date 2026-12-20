@@ -24,7 +24,7 @@
 
 <p><img src="docs/images/hero.jpg" width="100%" alt="The fan layout: wallpapers spread as wedges around a numbered hub, with a row of glass controls across the top."></p>
 
-<!-- Showcase video goes here. -->
+[<!-- Showcase video goes here. -->](https://github.com/user-attachments/assets/0596662e-b3ed-4ba6-b227-cfc8ca081ec5)
 
 ## Based on skwd-wall
 
