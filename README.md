@@ -86,7 +86,7 @@ drop any color from the palette.
 
 Choose a folder of pictures, press your shortcut once, and pick a layout. You can
 change all of it later in **Settings**, from the menu bar icon or by opening the
-app again, which helps if a menu bar manager hides the icon.
+app again. The menu bar icon can be hidden there too.
 
 ## Terminal colors
 

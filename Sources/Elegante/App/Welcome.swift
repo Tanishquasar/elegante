@@ -10,6 +10,8 @@ protocol AppActions: AnyObject {
     var hotKeyRegistered: Bool { get }
     func openPicker()
     func showWelcome()
+    /// Shows or hides the menu bar icon, as Settings now says.
+    func updateMenuBarIcon()
 }
 
 /// A window that is all content, closing on ⌘W as usual without a menu bar.
@@ -221,7 +223,7 @@ final class Welcome: NSObject, NSWindowDelegate {
         for case let label as NSTextField in words.arrangedSubviews { label.preferredMaxLayoutWidth = 316 }
         let row = NSStackView(views: [icon, words])
         row.spacing = 10
-        row.alignment = .top
+        row.alignment = .centerY
         return row
     }
 

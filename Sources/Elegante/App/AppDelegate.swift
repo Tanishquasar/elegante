@@ -18,6 +18,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate, AppAct
         let menu = NSMenu()
         menu.delegate = self
         statusItem.menu = menu
+        updateMenuBarIcon()
 
         registerHotKey()
         rescan()
@@ -40,6 +41,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate, AppAct
     }
 
     // MARK: - Windows
+
+    func updateMenuBarIcon() { statusItem.isVisible = Settings.showsMenuBarIcon }
 
     var pictures: [URL] { store.urls }
     var hotKeyRegistered: Bool { hotKey != nil }

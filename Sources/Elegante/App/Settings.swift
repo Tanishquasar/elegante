@@ -70,6 +70,12 @@ enum Settings {
         return !used
     }
 
+    /// Hidden, the app is reached by its shortcut, or by opening it again.
+    static var showsMenuBarIcon: Bool {
+        get { !defaults.bool(forKey: "hidesMenuBarIcon") }
+        set { defaults.set(!newValue, forKey: "hidesMenuBarIcon") }
+    }
+
     /// Set once the welcome has been finished or closed.
     static var welcomed: Bool {
         get { defaults.bool(forKey: "welcomed") }

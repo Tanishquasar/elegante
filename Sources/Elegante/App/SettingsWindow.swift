@@ -58,10 +58,15 @@ final class SettingsWindow: NSObject, NSWindowDelegate {
            let detail = words.arrangedSubviews.last as? NSTextField {
             recorder.explain(on: detail)
         }
+        let iconHint = "When hidden, open Élégante again to get here"
         let general: [NSView] = [
             row("Wallpaper folder", "\((Settings.folder.path as NSString).abbreviatingWithTildeInPath) · \(count) pictures",
                 Controls.button("Choose…") { [weak self] in self?.chooseFolder() }),
             shortcut,
+            row("Show menu bar icon", iconHint, Controls.toggle(Settings.showsMenuBarIcon) { [weak self] on in
+                Settings.showsMenuBarIcon = on
+                self?.app.updateMenuBarIcon()
+            }),
             row("Open at login", nil, Controls.toggle(Installer.opensAtLogin) { [weak self] on in
                 if !Installer.setOpensAtLogin(on) { NSSound.beep(); self?.build() }
             }),
@@ -72,11 +77,15 @@ final class SettingsWindow: NSObject, NSWindowDelegate {
                 self?.window.close()
                 self?.app.showWelcome()
             }),
+            // Quit is here too, for when there's no menu bar icon to hold it.
             row("Élégante \(Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "")", nil,
-                Controls.button("About") {
-                    NSApp.activate(ignoringOtherApps: true)
-                    NSApp.orderFrontStandardAboutPanel(nil)
-                }),
+                NSStackView(views: [
+                    Controls.button("About") {
+                        NSApp.activate(ignoringOtherApps: true)
+                        NSApp.orderFrontStandardAboutPanel(nil)
+                    },
+                    Controls.button("Quit") { NSApp.terminate(nil) },
+                ])),
         ]
 
         var sections: [NSView] = []

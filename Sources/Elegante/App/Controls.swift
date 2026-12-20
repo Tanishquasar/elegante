@@ -15,7 +15,9 @@ enum Controls {
 
     static func button(_ title: String, prominent: Bool = false, action: @escaping () -> Void) -> NSButton {
         let button = ActionButton(title: title, run: action)
-        if #available(macOS 26.0, *), Glass.isLiquid { button.bezelStyle = .glass } else { button.bezelStyle = .rounded }
+        // Not .glass: inside a glass pane that bezel doesn't draw, and the button
+        // reads as plain text. The standard one takes the system's look.
+        button.bezelStyle = .rounded
         button.controlSize = .large
         if prominent {
             button.bezelColor = .controlAccentColor
