@@ -37,8 +37,13 @@ version, so please report its bugs [here](../../issues).
 
 ## Install
 
-Download the disk image from [Releases](../../releases/latest), drag Elegante
-into Applications and open it.
+With [Homebrew](https://brew.sh):
+
+    brew tap tanishquasar/elegante https://github.com/Tanishquasar/elegante
+    brew install --cask tanishquasar/elegante/elegante
+
+Or download the disk image from [Releases](../../releases/latest) and drag
+Elegante into Applications. Then open it.
 
 The build isn't notarized by Apple, so macOS blocks it the first time. Open
 **System Settings › Privacy & Security** and click **Open Anyway**.
